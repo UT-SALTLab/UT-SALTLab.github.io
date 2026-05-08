@@ -8,7 +8,17 @@
 #  education3:
 #  education4:
 
-- name: Irene Wang
+- name: Anya Goyal
+  photo: saltshaker.jpg                                                                     
+  info: Undergraduate student (UTCS)                                                     
+  number_educ: 0
+
+- name: Vivian Zhao
+  photo: saltshaker.jpg                                                                     
+  info: Undergraduate student (UTCS)                                                     
+  number_educ: 0  
+
+- name: Krishna Shah
   photo: saltshaker.jpg                                                                     
   info: Undergraduate student (UTCS)                                                     
   number_educ: 0  
